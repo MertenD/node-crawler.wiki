@@ -1,12 +1,10 @@
-# Implementing a New Node
-
 Follow these steps when you need to create a new Node:
 
-## Step 1: Add the Node to the NodeType Enum
+# Step 1: Add the Node to the NodeType Enum
 
 Next, add your newly created Node to the **config/NodeType** enum.
 
-## Step 2: Create the New Node
+# Step 2: Create the New Node
 
 First, create a new file in the **components/editor/pages/canvas/nodes** directory. In this file, you will define the following elements:
 
@@ -48,15 +46,15 @@ export const [NAME]Options = createOptionsComponent<[NAME]NodeData>("Start", ({ 
 })
 ```
 
-## Step 3: Add Metadata to NodesInformation.tsx
+# Step 3: Add Metadata to NodesInformation.tsx
 
 Add all metadata of the new Node to the **config/NodesInformation.tsx** file.
 
-## Step 4: Add Connection Rules
+# Step 4: Add Connection Rules
 
 Define the connection rules for the new Node in the **config/ConnectionRules.ts** file.
 
-## Step 5: Create a New Node Class for Execution
+# Step 5: Create a New Node Class for Execution
 
 You need to create a new class in the **engine/nodes** directory. This class should extend the ```BasicNode``` interface. Below is a basic template for your reference:
 
@@ -96,7 +94,7 @@ export class Engine[NAME]Node implements BasicNode {
 }
 ```
 
-## Step 6: Add Node Transformation Logic
+# Step 6: Add Node Transformation Logic
 
 The final step involves adding the transformation logic for the node. This transformation will convert a [React Flow](https://reactflow.dev/) Node 
 into an instance of your newly created class from **Step 5**. To do this, navigate to the **util/NodeMapTransformer.ts** file and 
