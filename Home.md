@@ -10,9 +10,9 @@ Node-Crawler is a Node.js-based web application for creating custom web crawlers
 
 ## Getting Started
 
-If you're new to Node-Crawler, I recommend starting with the installation instructions provided in the repository's README. I've made the setup process straightforward, whether you're working in a development environment or deploying for production.
+If you're new to Node-Crawler, I recommend starting with the installation instructions provided in the repository's wiki. I've made the setup process straightforward, whether you're working in a development environment or deploying for production.
 
-[Installation Guide](https://github.com/MertenD/node-crawler#installation)
+[Installation Guide](https://github.com/MertenD/node-crawler/wiki/Installation-Guide)
 
 ## Extending Node-Crawler
 
