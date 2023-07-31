@@ -33,3 +33,4 @@
 - [Utilities](Utilities)
   - [Input/Output Utilities](Utilities#inputoutput-utilities)
   - [Node Map Transformer](Utilities#node-map-transformer)
+- [Implementing a New Node](Implementing-a-New-Node)
