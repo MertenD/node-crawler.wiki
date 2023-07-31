@@ -1,4 +1,4 @@
-- [General Overview and Application Structure]()
+- [Home]()
   - [Welcome to Node-Crawler's Wiki!](#Welcome-to-Node-Crawler's-Wiki!)
   - [Introduction to Node Crawler](#introduction-to-node-crawler)
   - [Project Goals and Use Cases](#project-goals-and-use-cases)
