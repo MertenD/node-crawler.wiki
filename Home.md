@@ -8,8 +8,8 @@ Here you'll find detailed documentation about each of the functionalities of thi
 
 Node-Crawler is a highly customizable, Node-based web application for creating web crawlers and further processing and transforming the retrieved data. Users can build tailor-made web crawlers and manipulate and transform the collected data as needed. The output data format can be set to a wide range of formats including JSON, CSV, and various database formats.
 
-![Overview](public/node-crawler-overview-canvas.png)
-![Overview](public/node-crawler-overview-output.png)
+![](https://raw.githubusercontent.com/MertenD/node-crawler/master/public/node-crawler-overview-canvas.png)
+![](https://raw.githubusercontent.com/MertenD/node-crawler/master/public/node-crawler-overview-output.png)
 
 ## Project Goals and Use Cases
 
