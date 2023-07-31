@@ -1,5 +1,3 @@
-# Welcome to Node-Crawler's Wiki!
-
 Welcome to the official wiki page of the Node-Crawler repository. This is your go-to resource for understanding and using this tool. Node-Crawler is a powerful, flexible, and easy-to-use web crawler, with a node-based editing system built on top of [Next.js](https://nextjs.org/) and [React Flow](https://reactflow.dev/). 
 
 Here you'll find detailed documentation about each of the functionalities of this application and guides on how to extend the application to help you make the most out of Node-Crawler. 
