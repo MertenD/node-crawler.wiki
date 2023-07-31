@@ -1,4 +1,4 @@
-- [General Overview and Application Structure](General-Overview-and-Application-Structure)
+- [General Overview and Application Structure](/)
   - [Introduction to Node Crawler](General-Overview-and-Application-Structure#introduction-to-node-crawler)
   - [Project Goals and Use Cases](General-Overview-and-Application-Structure#project-goals-and-use-cases)
   - [System Requirements and Installation Guide](General-Overview-and-Application-Structure#system-requirements-and-installation-guide)
