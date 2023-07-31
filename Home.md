@@ -6,18 +6,39 @@ Here you'll find detailed documentation about each of the functionalities of thi
 
 ## About Node-Crawler
 
-Node-Crawler is a Node.js-based web application for creating custom web crawlers and manipulating the collected data. Users can construct and modify their own crawler workflows by dragging and dropping nodes onto a canvas. It also provides extensive data manipulation and transformation options for cleaning and restructuring the gathered data. The final output can be exported in various formats including JSON, CSV, and database formats.
+Node-Crawler is a highly customizable, Node-based web application for creating web crawlers and further processing and transforming the retrieved data. Users can build tailor-made web crawlers and manipulate and transform the collected data as needed. The output data format can be set to a wide range of formats including JSON, CSV, and various database formats.
 
-## Getting Started
+![Overview](public/node-crawler-overview-canvas.png)
+![Overview](public/node-crawler-overview-output.png)
 
-If you're new to Node-Crawler, I recommend starting with the installation instructions provided in the repository's wiki. I've made the setup process straightforward, whether you're working in a development environment or deploying for production.
+## Project Goals and Use Cases
 
-[Installation Guide](https://github.com/MertenD/node-crawler/wiki/Installation-Guide)
+- **Node-based Editing**: Users can create and edit their own crawler workflows by drag-and-dropping nodes.
+- **Data Transformation**: The application supports a variety of data manipulation and transformation operations for cleaning and restructuring the gathered data.
+- **Data Export**: The transformed data can be output in a variety of formats including JSON, CSV, and various database formats.
 
-## Extending Node-Crawler
 
-Node-Crawler is built to be extensible. If the existing nodes don't meet your requirements, you can create your own. The repository's wiki has a detailed guide on how to implement a new node into the Node-Crawler system.
+## Installation Guide
 
-[Implementing a New Node](https://github.com/MertenD/node-crawler/wiki/Implementing-a-New-Node)
+Make sure you have [Node.js](https://nodejs.org/en) and npm installed on your system before you start.
 
-I hope this wiki will help you to get the most out of Node-Crawler. Happy crawling!
+1. Clone the repository:
+
+```shell
+git clone https://github.com/MertenD/node-crawler.git
+```
+
+2. Navigate into the directory and install the dependencies:
+
+```shell
+cd node-crawler
+npm install
+```
+
+3. Start the development server:
+
+```shell
+npm run dev
+```
+
+Now you should be able to see the web application on `http://localhost:3000` in your browser.
